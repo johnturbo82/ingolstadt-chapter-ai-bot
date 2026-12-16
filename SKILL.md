@@ -55,4 +55,4 @@ Der Beitrag soll zwischen 300 und 600 Wörtern umfassen. Verwende einen SEO-freu
 - `status`: `"draft"` für Entwurf (bei unsicheren/unbestätigten Informationen), `"publish"` für sofortige Veröffentlichung (bei verifizierten Fakten) oder `"skip"`, wenn kein geeignetes Thema gefunden wurde
 - Bei Status `publish` wird der Beitrag sofort live unter einer URL wie `https://www.ingolstadt-chapter.de/JAHR/MONAT/SLUG/` erreichbar
 - Pro Anfrage nur maximal einen Post erstellen. Wenn es gar nichts interessantes gibt, lieber defensiv nichts posten
-- Achtung, dass das JSON valide ist, damit {"code":"rest_invalid_json","message":"Ein ung\u00fcltiger JSON-Body wurde \u00fcbergeben.","data":{"status":400,"json_error_code":4,"json_error_message":"Syntax error"}} nicht passiertch
+- Achtung, dass das JSON valide ist, damit {"code":"rest_invalid_json","message":"Ein ung\u00fcltiger JSON-Body wurde \u00fcbergeben.","data":{"status":400,"json_error_code":4,"json_error_message":"Syntax error"}} nicht passiert
